@@ -1,0 +1,19 @@
+# Build files
+build/
+cmake-build-*/
+*.o
+*.dSYM/
+/blur_background
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
